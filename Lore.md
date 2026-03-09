@@ -1,7 +1,12 @@
 # This is the lore.
 
-In the ancient world of **Saal**, people lived peacefully. The great famine was over after near 50 years of drought and suffering. During this time, the Gods had been giving gifts to the people, to mild their suffering~
-1. But a new age for agriculture came. **Dina**, the daughter of the king **Kelia**, was a prolific inventor and saved the people with her new technologies, from irrigation, to dessalinization, from fertilzer to mathematics and logic. Food grew in abundance, water was everyone and with it, people thrived. Population grew exponentially, towns quickly became cities, and cities became huge metropolis. The new age of technology brought numerous schools, research labs and universities. Being a scientist became the most prestigious, desired and respected path in one's life.
+TL;DR:
+
+In Saal, a 50-year drought ended when Dina, daughter of King Kelia, transformed society through revolutionary agricultural and scientific inventions, creating a prosperous, technology-driven civilization that gradually abandoned devotion to the gods. Eros, son of the shaman Helia, began receiving visions warning that the forgotten gods would punish humanity. Ignored by most, he led a small group to Mount Gwú shortly before a catastrophic meteor struck the world, causing earthquakes, tsunamis, firestorms, and years of rain that flooded nearly all land. Surviving in mountain caves and aided by the subterranean Montari, the group later founded Lumora and rebuilt society around five pillars: the Faithful (religion), the Divers (technology recovery), the Traders (economy), the Builders (progress), and the Soldiers (military). 🌍
+
+# 
+
+In the ancient world of **Saal**, people lived peacefully. The great famine was over after near 50 years of drought and suffering. During this time, the Gods had been giving gifts to the people, to mild their suffering. But a new age for agriculture came. **Dina**, the daughter of the king **Kelia**, was a prolific inventor and saved the people with her new technologies, from irrigation, to dessalinization, from fertilzer to mathematics and logic. Food grew in abundance, water was everyone and with it, people thrived. Population grew exponentially, towns quickly became cities, and cities became huge metropolis. The new age of technology brought numerous schools, research labs and universities. Being a scientist became the most prestigious, desired and respected path in one's life.
 
 But in this new age, people were leaving behind their ancient traditions, ignoring religions and the will of the Gods. In the big cities, worshiping was no longer a common practise, people lived for the pretige, reputation and money. And Gods were not happy about it, as they were being forgotton...
 
