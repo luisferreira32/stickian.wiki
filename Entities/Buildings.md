@@ -34,5 +34,4 @@ There are six main building categories:
 | 20 | Cathedral     | Religion   | Religious conversion               |
 
 
-
 🚧 Work in Progress 🚧
